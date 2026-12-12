@@ -1,0 +1,7 @@
+﻿.godot/
+web-export/
+.autoconverted/
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
